@@ -1,0 +1,789 @@
+
+/* ==========================================
+   ÉLÉVÉ - PREMIUM LUXURY HOME PAGE
+========================================== */
+
+.eleve-home {
+    background: #17120F;
+    color: #F5EFE5;
+    overflow: hidden;
+}
+
+.eleve-home img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.eleve-home a {
+    text-decoration: none;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.eleve-hero {
+    min-height: 720px;
+    height: calc(100vh - 85px);
+    max-height: 900px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #211711;
+    overflow: hidden;
+}
+
+.eleve-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: eleveHeroZoom 14s ease-in-out infinite alternate;
+}
+
+.eleve-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg,
+            rgba(23, 18, 15, 0.96) 0%,
+            rgba(23, 18, 15, 0.82) 38%,
+            rgba(23, 18, 15, 0.30) 75%,
+            rgba(23, 18, 15, 0.45) 100%
+        ),
+        linear-gradient(0deg,
+            rgba(23, 18, 15, 0.65),
+            transparent 35%
+        );
+}
+
+.eleve-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 60px 10%;
+    animation: eleveFadeUp 1.2s ease both;
+}
+
+.eleve-hero-kicker {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #C6A15B;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.eleve-hero-kicker span {
+    width: 35px;
+    height: 1px;
+    background: #C6A15B;
+}
+
+.eleve-hero-content h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(55px, 7.5vw, 100px);
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin: 0;
+    color: #F5EFE5;
+}
+
+.eleve-hero-content h1 em {
+    color: #C6A15B;
+    font-weight: 400;
+}
+
+.eleve-hero-content > p {
+    color: #D0C1B4;
+    max-width: 480px;
+    font-size: 14px;
+    line-height: 2;
+    margin: 28px 0 35px;
+}
+
+.eleve-hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* BUTTONS */
+
+.eleve-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 17px 24px;
+    background: #C6A15B;
+    color: #17120F;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid #C6A15B;
+    transition: all 0.4s ease;
+}
+
+.eleve-btn-primary span {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.eleve-btn-primary:hover {
+    background: transparent;
+    color: #C6A15B;
+}
+
+.eleve-btn-primary:hover span {
+    transform: translate(4px, -4px);
+}
+
+.eleve-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 23px;
+    border: 1px solid rgba(245, 239, 229, 0.5);
+    color: #F5EFE5;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: all 0.35s ease;
+}
+
+.eleve-btn-outline:hover {
+    border-color: #C6A15B;
+    color: #C6A15B;
+    background: rgba(198, 161, 91, 0.08);
+}
+
+.eleve-hero-side-text {
+    position: absolute;
+    right: 35px;
+    top: 50%;
+    writing-mode: vertical-rl;
+    color: rgba(245, 239, 229, 0.65);
+    letter-spacing: 4px;
+    font-size: 9px;
+    z-index: 2;
+}
+
+.eleve-hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 10%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+.eleve-hero-line {
+    width: 65px;
+    height: 1px;
+    background: #806447;
+}
+
+/* ==========================================
+   SECTION COMMON STYLING
+========================================== */
+
+.eleve-section-kicker {
+    display: inline-block;
+    color: #C6A15B;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.eleve-home h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(38px, 4.5vw, 58px);
+    line-height: 1.2;
+    font-weight: 400;
+    color: #F5EFE5;
+}
+
+.eleve-home h2 em {
+    color: #C6A15B;
+    font-weight: 400;
+}
+
+/* ==========================================
+   INTRODUCTION SECTION
+========================================== */
+
+.eleve-intro {
+    padding: 125px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 100px;
+    align-items: center;
+    background: #1D1713;
+}
+
+.eleve-intro-left h2 {
+    margin: 0 0 45px;
+}
+
+.eleve-intro-image-wrap {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+}
+
+.eleve-intro-image-wrap img {
+    height: 100%;
+    transition: transform 0.8s ease;
+}
+
+.eleve-intro-image-wrap:hover img {
+    transform: scale(1.06);
+}
+
+.eleve-image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 17px 20px;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(transparent, rgba(23, 18, 15, 0.9));
+    color: #F5EFE5;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.eleve-intro-right {
+    padding-top: 35px;
+    position: relative;
+}
+
+.eleve-intro-number {
+    color: rgba(198, 161, 91, 0.13);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 130px;
+    line-height: 1;
+    position: absolute;
+    top: -60px;
+    right: 0;
+}
+
+.eleve-intro-lead {
+    position: relative;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    line-height: 1.65;
+    color: #E7D9C9;
+    margin-bottom: 25px;
+}
+
+.eleve-intro-description {
+    color: #AFA096;
+    font-size: 13px;
+    line-height: 2.1;
+    margin-bottom: 30px;
+}
+
+.eleve-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #806447;
+    color: #C6A15B;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.eleve-text-link span {
+    font-size: 17px;
+}
+
+.eleve-text-link:hover {
+    color: #F5EFE5;
+    border-color: #C6A15B;
+}
+
+.eleve-intro-stats {
+    display: flex;
+    gap: 55px;
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(198, 161, 91, 0.2);
+}
+
+.eleve-intro-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.eleve-intro-stats strong {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 35px;
+    font-weight: 400;
+    color: #C6A15B;
+}
+
+.eleve-intro-stats span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #AFA096;
+}
+
+/* ==========================================
+   SIGNATURE DISHES
+========================================== */
+
+.eleve-signature {
+    padding: 120px 9%;
+    background: #17120F;
+}
+
+.eleve-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.eleve-section-heading h2 {
+    margin: 0;
+}
+
+.eleve-section-heading > a {
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+.eleve-dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.eleve-dish-card {
+    background: #211914;
+    border: 1px solid rgba(198, 161, 91, 0.13);
+    transition: transform 0.4s ease, border-color 0.4s ease;
+    overflow: hidden;
+}
+
+.eleve-dish-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(198, 161, 91, 0.6);
+}
+
+.eleve-dish-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.eleve-dish-image img {
+    height: 100%;
+    transition: transform 0.7s ease;
+}
+
+.eleve-dish-card:hover .eleve-dish-image img {
+    transform: scale(1.09);
+}
+
+.eleve-dish-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #C6A15B;
+    color: #C6A15B;
+    background: rgba(23, 18, 15, 0.85);
+    font-size: 11px;
+}
+
+.eleve-dish-price {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding: 13px 20px;
+    background: #C6A15B;
+    color: #17120F;
+    font-size: 16px;
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.eleve-dish-info {
+    padding: 28px 25px 30px;
+}
+
+.eleve-dish-category {
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.eleve-dish-info h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #F5EFE5;
+    font-size: 25px;
+    font-weight: 400;
+    margin: 13px 0;
+}
+
+.eleve-dish-info p {
+    color: #AFA096;
+    font-size: 12px;
+    line-height: 1.9;
+    min-height: 48px;
+}
+
+.eleve-dish-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.eleve-dish-info a span {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.eleve-dish-info a:hover span {
+    transform: translate(4px, -4px);
+}
+
+/* ==========================================
+   DINING EXPERIENCE
+========================================== */
+
+.eleve-experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 700px;
+    background: #291C17;
+}
+
+.eleve-experience-image {
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.eleve-experience-image img {
+    height: 100%;
+    min-height: 650px;
+    transition: transform 1s ease;
+}
+
+.eleve-experience-image:hover img {
+    transform: scale(1.04);
+}
+
+.eleve-experience-content {
+    padding: 95px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.eleve-experience-content h2 {
+    margin: 0 0 22px;
+}
+
+.eleve-experience-content > p {
+    color: #BFB1A5;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.eleve-experience-features {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.eleve-experience-features > div {
+    display: flex;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(198, 161, 91, 0.2);
+}
+
+.eleve-experience-features > div > span {
+    color: #C6A15B;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+}
+
+.eleve-experience-features h4 {
+    color: #F5EFE5;
+    font-size: 17px;
+    font-weight: 400;
+    margin: 0 0 7px;
+}
+
+.eleve-experience-features p {
+    color: #AFA096;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ==========================================
+   RESERVATION BANNER
+========================================== */
+
+.eleve-reservation {
+    position: relative;
+    min-height: 500px;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(128, 100, 71, 0.24),
+            transparent 65%
+        ),
+        #17120F;
+    border-top: 1px solid rgba(198, 161, 91, 0.2);
+}
+
+.eleve-reservation-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+}
+
+.eleve-reservation-content h2 {
+    font-size: clamp(40px, 5vw, 65px);
+    margin: 0 0 22px;
+}
+
+.eleve-reservation-content p {
+    color: #BFB1A5;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.eleve-reservation-decoration {
+    position: absolute;
+    right: 5%;
+    bottom: -130px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 450px;
+    line-height: 1;
+    color: rgba(198, 161, 91, 0.035);
+    pointer-events: none;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes eleveFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes eleveHeroZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .eleve-intro {
+        padding: 90px 6%;
+        gap: 50px;
+    }
+
+    .eleve-signature {
+        padding: 90px 6%;
+    }
+
+    .eleve-dish-image {
+        height: 240px;
+    }
+
+    .eleve-experience-content {
+        padding: 70px 7%;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .eleve-hero {
+        height: 680px;
+        min-height: 620px;
+    }
+
+    .eleve-hero-content {
+        padding: 40px 7%;
+    }
+
+    .eleve-hero-content h1 {
+        font-size: clamp(48px, 12vw, 68px);
+    }
+
+    .eleve-hero-kicker {
+        font-size: 8px;
+        letter-spacing: 2px;
+        gap: 8px;
+    }
+
+    .eleve-hero-kicker span {
+        width: 20px;
+    }
+
+    .eleve-hero-content > p {
+        font-size: 12px;
+    }
+
+    .eleve-hero-side-text {
+        display: none;
+    }
+
+    .eleve-hero-bottom {
+        left: 7%;
+        bottom: 22px;
+    }
+
+    .eleve-btn-primary,
+    .eleve-btn-outline {
+        padding: 15px 16px;
+        font-size: 9px;
+    }
+
+    .eleve-intro {
+        grid-template-columns: 1fr;
+        padding: 80px 7%;
+        gap: 45px;
+    }
+
+    .eleve-intro-image-wrap {
+        height: 300px;
+    }
+
+    .eleve-intro-right {
+        padding-top: 10px;
+    }
+
+    .eleve-intro-number {
+        font-size: 90px;
+        top: -30px;
+    }
+
+    .eleve-intro-lead {
+        font-size: 21px;
+    }
+
+    .eleve-intro-stats {
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .eleve-signature {
+        padding: 80px 7%;
+    }
+
+    .eleve-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 35px;
+    }
+
+    .eleve-dishes-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .eleve-dish-image {
+        height: 280px;
+    }
+
+    .eleve-experience {
+        grid-template-columns: 1fr;
+    }
+
+    .eleve-experience-image,
+    .eleve-experience-image img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .eleve-experience-content {
+        padding: 65px 7%;
+    }
+
+    .eleve-reservation {
+        min-height: 430px;
+        padding: 75px 7%;
+    }
+
+    .eleve-reservation-decoration {
+        font-size: 260px;
+        bottom: -65px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .eleve-hero-buttons {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .eleve-intro-stats {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+}

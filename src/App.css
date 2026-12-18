@@ -1,0 +1,141 @@
+
+/* =========================================
+   ÉLÉVÉ - GLOBAL WEBSITE STYLING
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+:root {
+    --eleve-dark: #17120F;
+    --eleve-chocolate: #291C17;
+    --eleve-gold: #C6A15B;
+    --eleve-ivory: #F5EFE5;
+    --eleve-bronze: #806447;
+    --eleve-muted: #BFB1A5;
+
+    --eleve-heading: 'Playfair Display', Georgia, serif;
+    --eleve-body: 'DM Sans', sans-serif;
+}
+
+/* GLOBAL */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--eleve-dark);
+    color: var(--eleve-ivory);
+    font-family: var(--eleve-body);
+    overflow-x: hidden;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.eleve-website {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--eleve-dark);
+}
+
+.eleve-website img {
+    max-width: 100%;
+}
+
+.eleve-website a {
+    transition: all 0.3s ease;
+}
+
+.eleve-website button,
+.eleve-website input,
+.eleve-website textarea,
+.eleve-website select {
+    font-family: var(--eleve-body);
+}
+
+.eleve-website h1,
+.eleve-website h2,
+.eleve-website h3,
+.eleve-website h4 {
+    font-family: var(--eleve-heading);
+}
+
+/* TEXT SELECTION */
+
+::selection {
+    background: var(--eleve-gold);
+    color: var(--eleve-dark);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #17120F;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #806447;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #C6A15B;
+}
+
+/* TEMPORARY PAGE PLACEHOLDER */
+
+.eleve-coming-soon {
+    min-height: 480px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(128, 100, 71, 0.17),
+            transparent 60%
+        ),
+        #17120F;
+}
+
+.eleve-coming-soon > span {
+    color: var(--eleve-gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.eleve-coming-soon h1 {
+    color: var(--eleve-ivory);
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 400;
+    margin: 25px 0 15px;
+}
+
+.eleve-coming-soon p {
+    color: var(--eleve-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .eleve-coming-soon {
+        min-height: 380px;
+        padding: 70px 20px;
+    }
+
+}

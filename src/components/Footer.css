@@ -1,0 +1,259 @@
+
+/* =====================================
+   ÉLÉVÉ - LUXURY RESTAURANT FOOTER
+===================================== */
+
+.eleve-footer {
+    background: #17120F;
+    color: #F5EFE5;
+    border-top: 1px solid rgba(198, 161, 91, 0.3);
+}
+
+/* MAIN FOOTER */
+
+.eleve-footer-main {
+    max-width: 1450px;
+    margin: auto;
+    padding: 85px 6%;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1.2fr 1.2fr;
+    gap: 55px;
+}
+
+/* BRAND */
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #F5EFE5;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #C6A15B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #C6A15B;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    transition: 0.4s ease;
+}
+
+.footer-logo:hover span {
+    background: #C6A15B;
+    color: #17120F;
+    transform: rotate(45deg);
+}
+
+.footer-logo strong {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 4px;
+    font-weight: 400;
+}
+
+.footer-tagline {
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    margin-top: 17px;
+}
+
+.footer-description {
+    color: #AFA096;
+    font-size: 13px;
+    line-height: 2;
+    margin: 22px 0;
+    max-width: 310px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #594532;
+    color: #C6A15B;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1px;
+    transition: all 0.35s ease;
+}
+
+.footer-socials a:hover {
+    background: #C6A15B;
+    border-color: #C6A15B;
+    color: #17120F;
+    transform: translateY(-5px);
+}
+
+/* FOOTER HEADINGS */
+
+.eleve-footer-main h3 {
+    color: #C6A15B;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.eleve-footer-main h3::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 1px;
+    background: #806447;
+    margin-top: 13px;
+}
+
+/* QUICK LINKS */
+
+.eleve-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.eleve-footer-links a {
+    color: #BFB1A5;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 17px;
+    transition: all 0.3s ease;
+}
+
+.eleve-footer-links a:hover {
+    color: #C6A15B;
+    padding-left: 7px;
+}
+
+/* OPENING HOURS */
+
+.footer-hour-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(198, 161, 91, 0.15);
+    font-size: 11px;
+}
+
+.footer-hour-row span:first-child {
+    color: #BFB1A5;
+}
+
+.footer-hour-row span:last-child {
+    color: #E5D6C2;
+    white-space: nowrap;
+}
+
+.footer-hours-note {
+    color: #806447;
+    font-size: 10px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+/* CONTACT */
+
+.eleve-footer-contact p {
+    color: #BFB1A5;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 19px;
+}
+
+.eleve-footer-contact p span {
+    display: block;
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+.footer-contact-link {
+    display: inline-block;
+    color: #C6A15B;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    border-bottom: 1px solid #806447;
+    padding-bottom: 8px;
+    margin-top: 8px;
+    transition: 0.3s ease;
+}
+
+.footer-contact-link:hover {
+    color: #F5EFE5;
+    border-color: #F5EFE5;
+}
+
+/* BOTTOM BAR */
+
+.eleve-footer-bottom {
+    border-top: 1px solid rgba(198, 161, 91, 0.2);
+    padding: 23px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.eleve-footer-bottom p {
+    color: #806F62;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+
+    .eleve-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+        padding: 70px 5%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .eleve-footer-main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 8%;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .eleve-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 6%;
+    }
+
+    .eleve-footer-bottom p {
+        line-height: 1.8;
+    }
+}

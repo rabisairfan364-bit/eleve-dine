@@ -1,0 +1,612 @@
+
+/* ==========================================
+   ÉLÉVÉ - ABOUT PAGE
+========================================== */
+
+.eleve-about {
+    background: #17120F;
+    color: #F5EFE5;
+    overflow: hidden;
+}
+
+.eleve-about img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.eleve-about a {
+    text-decoration: none;
+}
+
+/* ABOUT HERO */
+
+.eleve-about-hero {
+    min-height: 540px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #291C17;
+}
+
+.eleve-about-hero > img {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+}
+
+.eleve-about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(23, 18, 15, 0.96),
+        rgba(23, 18, 15, 0.75) 55%,
+        rgba(23, 18, 15, 0.35)
+    );
+}
+
+.eleve-about-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 100px 10%;
+    animation: eleveAboutReveal 1s ease both;
+}
+
+.eleve-about-hero-content > span {
+    color: #C6A15B;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.eleve-about-hero-content h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(48px, 6.5vw, 82px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.eleve-about-hero-content h1 em {
+    color: #C6A15B;
+}
+
+.eleve-about-hero-content > p {
+    color: #C5B8AA;
+    font-size: 13px;
+    line-height: 2;
+    max-width: 470px;
+}
+
+.eleve-about-breadcrumb {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #C6A15B;
+}
+
+.eleve-about-breadcrumb a {
+    color: #F5EFE5;
+}
+
+.eleve-about-breadcrumb a:hover {
+    color: #C6A15B;
+}
+
+/* COMMON KICKER */
+
+.eleve-about-kicker {
+    display: inline-block;
+    color: #C6A15B;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.eleve-about h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(37px, 4.2vw, 56px);
+    font-weight: 400;
+    line-height: 1.22;
+    color: #F5EFE5;
+}
+
+.eleve-about h2 em {
+    color: #C6A15B;
+}
+
+/* OUR STORY */
+
+.eleve-about-story {
+    padding: 125px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+    background: #1D1713;
+}
+
+.eleve-about-story-images {
+    position: relative;
+    min-height: 550px;
+}
+
+.eleve-story-image-main {
+    width: 82%;
+    height: 480px;
+    overflow: hidden;
+}
+
+.eleve-story-image-main img,
+.eleve-story-image-small img {
+    transition: transform 0.8s ease;
+}
+
+.eleve-story-image-main:hover img,
+.eleve-story-image-small:hover img {
+    transform: scale(1.07);
+}
+
+.eleve-story-image-small {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 48%;
+    height: 245px;
+    border: 8px solid #1D1713;
+    overflow: hidden;
+}
+
+.eleve-story-stamp {
+    position: absolute;
+    top: 35px;
+    right: -5px;
+    width: 125px;
+    height: 125px;
+    background: #C6A15B;
+    color: #17120F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(8deg);
+}
+
+.eleve-story-stamp span {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+}
+
+.eleve-story-stamp strong {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.eleve-about-story-content h2 {
+    margin: 0 0 25px;
+}
+
+.eleve-about-story-content > p {
+    color: #AFA096;
+    font-size: 13px;
+    line-height: 2.1;
+    margin-bottom: 18px;
+}
+
+.eleve-about-story-content .eleve-story-lead {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #E5D6C5;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.eleve-about-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #806447;
+    color: #C6A15B;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.eleve-about-link:hover {
+    color: #F5EFE5;
+}
+
+/* PHILOSOPHY */
+
+.eleve-about-philosophy {
+    padding: 115px 9%;
+    background: #17120F;
+}
+
+.eleve-philosophy-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 65px;
+}
+
+.eleve-philosophy-heading h2 {
+    margin: 0 0 20px;
+}
+
+.eleve-philosophy-heading > p {
+    color: #AFA096;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.eleve-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.eleve-value-card {
+    padding: 40px 32px;
+    min-height: 300px;
+    background: #211914;
+    border: 1px solid rgba(198, 161, 91, 0.16);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.eleve-value-card:hover {
+    transform: translateY(-8px);
+    border-color: #C6A15B;
+    background: #291C17;
+}
+
+.eleve-value-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: rgba(198, 161, 91, 0.45);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.eleve-value-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #806447;
+    color: #C6A15B;
+    font-size: 27px;
+    margin-bottom: 30px;
+    transition: all 0.4s ease;
+}
+
+.eleve-value-card:hover .eleve-value-icon {
+    background: #C6A15B;
+    color: #17120F;
+    transform: rotate(45deg);
+}
+
+.eleve-value-card h3 {
+    color: #F5EFE5;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.eleve-value-card p {
+    color: #AFA096;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.eleve-value-line {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #C6A15B;
+    transition: width 0.4s ease;
+}
+
+.eleve-value-card:hover .eleve-value-line {
+    width: 100%;
+}
+
+/* CHEF SECTION */
+
+.eleve-about-chef {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #291C17;
+}
+
+.eleve-chef-image {
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.eleve-chef-image img {
+    min-height: 650px;
+    transition: transform 0.9s ease;
+}
+
+.eleve-chef-image:hover img {
+    transform: scale(1.05);
+}
+
+.eleve-chef-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 90px 11%;
+}
+
+.eleve-chef-content h2 {
+    margin: 0 0 25px;
+}
+
+.eleve-chef-content > p {
+    color: #BFB1A5;
+    font-size: 13px;
+    line-height: 2.1;
+    margin-bottom: 18px;
+}
+
+.eleve-chef-signature {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(198, 161, 91, 0.3);
+    width: 100%;
+}
+
+.eleve-chef-signature span {
+    color: #AFA096;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.eleve-chef-signature strong {
+    color: #C6A15B;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+
+/* QUOTE */
+
+.eleve-about-quote {
+    padding: 110px 7%;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(128, 100, 71, 0.2),
+            transparent 70%
+        ),
+        #17120F;
+    border-bottom: 1px solid rgba(198, 161, 91, 0.2);
+}
+
+.eleve-quote-mark {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 100px;
+    line-height: 0.8;
+    color: #C6A15B;
+}
+
+.eleve-about-quote h2 {
+    font-size: clamp(30px, 4.5vw, 54px);
+    line-height: 1.4;
+    margin: 20px 0 30px;
+}
+
+.eleve-quote-bottom {
+    color: #C6A15B;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+/* CTA */
+
+.eleve-about-cta {
+    padding: 110px 7%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background: #211914;
+}
+
+.eleve-about-cta > div {
+    max-width: 750px;
+}
+
+.eleve-about-cta h2 {
+    margin: 0 0 20px;
+}
+
+.eleve-about-cta p {
+    color: #AFA096;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.eleve-about-cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.eleve-about-gold-btn,
+.eleve-about-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 24px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: all 0.35s ease;
+}
+
+.eleve-about-gold-btn {
+    background: #C6A15B;
+    border: 1px solid #C6A15B;
+    color: #17120F;
+}
+
+.eleve-about-gold-btn:hover {
+    background: transparent;
+    color: #C6A15B;
+}
+
+.eleve-about-outline-btn {
+    border: 1px solid #806447;
+    color: #C6A15B;
+}
+
+.eleve-about-outline-btn:hover {
+    border-color: #C6A15B;
+    background: rgba(198, 161, 91, 0.08);
+    color: #F5EFE5;
+}
+
+/* ANIMATION */
+
+@keyframes eleveAboutReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .eleve-about-story {
+        padding: 90px 6%;
+        gap: 55px;
+    }
+
+    .eleve-about-story-images {
+        min-height: 450px;
+    }
+
+    .eleve-story-image-main {
+        height: 390px;
+    }
+
+    .eleve-story-image-small {
+        height: 190px;
+    }
+
+    .eleve-chef-content {
+        padding: 65px 7%;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .eleve-about-hero {
+        min-height: 480px;
+    }
+
+    .eleve-about-hero-content {
+        padding: 75px 7%;
+    }
+
+    .eleve-about-hero-content h1 {
+        font-size: clamp(43px, 11vw, 60px);
+    }
+
+    .eleve-about-story {
+        grid-template-columns: 1fr;
+        padding: 80px 7%;
+        gap: 45px;
+    }
+
+    .eleve-about-story-images {
+        min-height: 400px;
+    }
+
+    .eleve-story-image-main {
+        height: 350px;
+        width: 85%;
+    }
+
+    .eleve-story-image-small {
+        height: 175px;
+        width: 48%;
+    }
+
+    .eleve-story-stamp {
+        width: 95px;
+        height: 95px;
+    }
+
+    .eleve-story-stamp strong {
+        font-size: 35px;
+    }
+
+    .eleve-about-philosophy {
+        padding: 80px 7%;
+    }
+
+    .eleve-values-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .eleve-value-card {
+        min-height: 250px;
+    }
+
+    .eleve-about-chef {
+        grid-template-columns: 1fr;
+    }
+
+    .eleve-chef-image,
+    .eleve-chef-image img {
+        min-height: 380px;
+        height: 380px;
+    }
+
+    .eleve-chef-content {
+        padding: 70px 7%;
+    }
+
+    .eleve-about-quote {
+        padding: 80px 7%;
+    }
+
+    .eleve-about-cta {
+        padding: 80px 7%;
+    }
+
+}

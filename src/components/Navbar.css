@@ -1,0 +1,200 @@
+
+/* =====================================
+   ÉLÉVÉ - PREMIUM LUXURY NAVBAR
+===================================== */
+
+.eleve-navbar {
+    width: 100%;
+    background: #17120F;
+    padding: 19px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+    transition: all 0.4s ease;
+}
+
+.eleve-nav-container {
+    max-width: 1500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* LOGO */
+
+.eleve-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+    color: #F5EFE5;
+}
+
+.eleve-brand-icon {
+    width: 49px;
+    height: 49px;
+    border: 1px solid #C6A15B;
+    color: #C6A15B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 31px;
+    transition: 0.4s ease;
+}
+
+.eleve-brand:hover .eleve-brand-icon {
+    background: #C6A15B;
+    color: #17120F;
+    transform: rotate(45deg);
+}
+
+.eleve-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.eleve-brand-text strong {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 4px;
+    font-weight: 400;
+}
+
+.eleve-brand-text small {
+    font-size: 9px;
+    color: #C6A15B;
+    letter-spacing: 3px;
+}
+
+/* NAVIGATION */
+
+.eleve-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.eleve-nav-links a {
+    color: #CFC3B7;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.eleve-nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -9px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #C6A15B;
+    transition: width 0.35s ease;
+}
+
+.eleve-nav-links a:hover,
+.eleve-nav-links a.active {
+    color: #C6A15B;
+}
+
+.eleve-nav-links a:hover::after,
+.eleve-nav-links a.active::after {
+    width: 100%;
+}
+
+/* RESERVATION BUTTON */
+
+.eleve-reserve-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 20px;
+    border: 1px solid #806447;
+    color: #C6A15B;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: all 0.35s ease;
+    white-space: nowrap;
+}
+
+.eleve-reserve-btn span {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.eleve-reserve-btn:hover {
+    background: #C6A15B;
+    color: #17120F;
+    border-color: #C6A15B;
+}
+
+.eleve-reserve-btn:hover .reserve-arrow {
+    transform: translate(3px, -3px);
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    .eleve-navbar {
+        padding: 17px 3%;
+    }
+
+    .eleve-nav-links {
+        gap: 19px;
+    }
+
+    .eleve-reserve-btn {
+        padding: 12px;
+        font-size: 9px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+    .eleve-nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .eleve-brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .eleve-nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px 22px;
+    }
+
+    .eleve-nav-links a {
+        font-size: 10px;
+    }
+
+    .eleve-reserve-btn {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .eleve-nav-links {
+        gap: 15px;
+    }
+
+    .eleve-nav-links a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+}
